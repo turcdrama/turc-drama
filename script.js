@@ -3,7 +3,7 @@ const SUPABASE_URL = 'https://xdhuzlqsefdcimlzraxg.supabase.co/rest/v1/';
 const SUPABASE_KEY = 'sb_publishable_xR7qc-wKXvSJJxagwsSfUw_82zDtFDK';
 
 const { createClient } = supabase;
-const db = createClient(SUPABASE_URL, SUPABASE_KEY);
+const db = createClient(https://xdhuzlqsefdcimlzraxg.supabase.co/rest/v1/, sb_publishable_xR7qc-wKXvSJJxagwsSfUw_82zDtFDK);
 
 // البحث والتصنيف
 const search = document.getElementById('search');
