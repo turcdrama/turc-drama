@@ -3,7 +3,7 @@ const SUPABASE_URL = 'https://xdhuzlqsefdcimlzraxg.supabase.co/rest/v1/';
 const SUPABASE_KEY = 'sb_publishable_xR7qc-wKXvSJJxagwsSfUw_82zDtFDK';
 
 const { createClient } = supabase;
-const db = createClient(https://xdhuzlqsefdcimlzraxg.supabase.co/rest/v1/L, sb_publishable_xR7qc-wKXvSJJxagwsSfUw_82zDtFDK);
+const db = createClient(SUPABASE_URL, SUPABASE_KEY);
 
 // البحث والتصنيف
 const search = document.getElementById('search');
@@ -63,7 +63,8 @@ async function loadSeries() {
     const { data, error } = await db
       .from('series')
       .select('*')
-    .eq('published', true);
+    .eq('published', true)
+.order('created_at', { ascending: false });
 
     if (error) throw error;
 
