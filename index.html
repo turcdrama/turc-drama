@@ -1,50 +1,69 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="TURC DRAMA — اكتشف المسلسلات التركية وأحدث الحلقات والإعلانات.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TURC DRAMA - عالم الدراما التركية. تابع أخبار المسلسلات التركية ومعلومات الحلقات وروابط المشاهدة المتاحة من مصادرها.">
+  <meta name="theme-color" content="#101010">
   <title>TURC DRAMA | عالم الدراما التركية</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="topbar">
-  <a class="brand" href="#"><span class="brand-mark">▶</span> TURC <b>DRAMA</b></a>
-  <nav><a class="active" href="#home">الرئيسية</a><a href="#series">المسلسلات</a><a href="#latest">أحدث الحلقات</a><a href="#about">عن الموقع</a></nav>
-  <div class="head-actions"><button class="search-toggle" aria-label="بحث">⌕</button><a class="admin-link" href="#admin">دخول الإدارة</a></div>
-</header>
-<main id="home">
-  <section class="hero">
-    <div class="hero-copy">
-      <span class="eyebrow">وجهتك للدراما التركية</span>
-      <h1>قصص تأسر القلب،<br><em>وحكايات لا تُنسى.</em></h1>
-      <p>تابع أخبار مسلسلاتك المفضلة، واكتشف الحلقات المتاحة عبر مشغلات ومصادر بث مرخّصة.</p>
-      <a class="primary" href="#series">اكتشف المسلسلات <span>←</span></a>
-    </div>
-    <div class="hero-art"><div class="art-glow"></div><div class="poster-label"><small>اختياراتنا لك</small><strong>دراما<br>تركية</strong><span>حكايات تستحق المتابعة</span></div></div>
-    <div class="hero-bottom"><span>01 / 03</span><span class="line"></span><span>دراما • رومانسية • تشويق</span></div>
-  </section>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">TD</span><span>TURC <b>DRAMA</b><small>عالم الدراما التركية</small></span></a>
+    <nav>
+      <a href="#home">الرئيسية</a><a href="#series">المسلسلات</a><a href="#episodes">الحلقات</a><a href="#news">الأخبار</a>
+    </nav>
+    <button class="menu" aria-label="القائمة" onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
+  </header>
 
-  <section class="section" id="series">
-    <div class="section-head"><div><span class="eyebrow">اختر حكايتك القادمة</span><h2>مسلسلات مميزة</h2></div><span class="muted">اكتشف عالم الدراما التركية</span></div>
-    <div class="toolbar"><label class="searchbox"><span>⌕</span><input id="search" placeholder="ابحث عن مسلسل..." /></label><select id="genre"><option value="all">كل التصنيفات</option><option>دراما</option><option>تشويق</option><option>رومانسي</option></select></div>
-    <div class="cards" id="cards">
-      <article class="series-card" data-title="المدينة البعيدة" data-genre="دراما"><div class="poster p1"><span class="poster-tag">الأكثر متابعة</span><span class="poster-title">المدينة<br>البعيدة</span></div><div class="card-info"><div><h3>المدينة البعيدة</h3><p>دراما • عائلي</p></div><button class="more" data-series="المدينة البعيدة">التفاصيل ↗</button></div></article>
-      <article class="series-card" data-title="هذا البحر سوف يفيض" data-genre="تشويق"><div class="poster p2"><span class="poster-title">هذا البحر<br>سوف يفيض</span></div><div class="card-info"><div><h3>هذا البحر سوف يفيض</h3><p>تشويق • دراما</p></div><button class="more" data-series="هذا البحر سوف يفيض">التفاصيل ↗</button></div></article>
-      <article class="series-card" data-title="نصف الأم" data-genre="دراما"><div class="poster p3"><span class="poster-title">نصف<br>الأم</span></div><div class="card-info"><div><h3>نصف الأم</h3><p>دراما • اجتماعي</p></div><button class="more" data-series="نصف الأم">التفاصيل ↗</button></div></article>
-    </div>
-    <p class="empty" id="empty" hidden>لا توجد نتائج مطابقة لبحثك.</p>
-  </section>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">TURKISH SERIES • EPISODES • NEWS</p>
+        <h1>عالم الدراما<br><em>التركية</em></h1>
+        <p class="hero-copy">مسلسلاتك المفضلة، أخبار النجوم، ومعلومات الحلقات الجديدة في مكان واحد.</p>
+        <a class="gold-button" href="#episodes">اكتشف أحدث الحلقات <span>←</span></a>
+      </div>
+      <div class="hero-stamp">حكايات<br><b>لا تُنسى</b></div>
+    </section>
 
-  <section class="latest" id="latest"><div class="section-head"><div><span class="eyebrow">جديد المنصة</span><h2>أحدث الحلقات</h2></div><span class="muted">تُضاف الحلقات بعد توفر مصدر مرخّص</span></div>
-    <div class="episode-row"><div class="episode-number">01</div><div><b>المدينة البعيدة</b><p>الحلقة الجديدة — رابط المشاهدة يضاف عند توفره</p></div><span class="status">قريباً</span></div>
-    <div class="episode-row"><div class="episode-number">02</div><div><b>هذا البحر سوف يفيض</b><p>آخر الإعلانات والتحديثات</p></div><span class="status">قريباً</span></div>
-    <div class="episode-row"><div class="episode-number">03</div><div><b>نصف الأم</b><p>تابع جديد الحلقات والأخبار</p></div><span class="status">قريباً</span></div>
-  </section>
-  <section class="admin-teaser" id="admin"><div><span class="eyebrow">مساحة المالك</span><h2>إدارة TURC DRAMA</h2><p>لوحة الإدارة ستكون مخصصة لحسابك وحدك، لإضافة المسلسلات والحلقات وروابط المشغلات المرخّصة.</p></div><span class="lock">♙ <small>مدير واحد • دخول محمي</small></span></section>
-</main>
-<footer id="about"><a class="brand" href="#">TURC <b>DRAMA</b></a><p>منصة عربية لعشاق الدراما التركية.</p><small>© 2026 TURC DRAMA — جميع الحقوق محفوظة.</small></footer>
-<div class="modal" id="modal" aria-hidden="true"><div class="modal-box"><button class="close" id="close">×</button><span class="eyebrow">صفحة المسلسل</span><h2 id="modal-title"></h2><p>ستظهر هنا نبذة المسلسل، المواسم والحلقات وروابط المشاهدة من المصادر الخارجية المرخّصة.</p><div class="notice">لم تتم إضافة أي رابط بث تجريبي. تُدرج روابط المشغلات بعد التحقق من الترخيص.</div></div></div>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="script.js"></script>
-</body></html>
+    <section class="ticker"><span>✦</span> جديد الدراما التركية <span>✦</span> أخبار النجوم <span>✦</span> مواعيد الحلقات <span>✦</span></section>
+
+    <section class="section" id="episodes">
+      <div class="section-heading"><div><p class="eyebrow">LATEST UPDATES</p><h2>أحدث الحلقات</h2></div><span class="heading-line"></span></div>
+      <div class="episode-feature">
+        <div class="feature-art"><span class="art-label">اختيار المحرر</span><div class="art-title">المدينة<br><b>البعيدة</b></div></div>
+        <div class="feature-info">
+          <p class="eyebrow">الموسم الأول</p>
+          <h3>المدينة البعيدة – الحلقة 78</h3>
+          <p>صفحة تجريبية لمشغّل الحلقة. سيتم عرض المشغّل هنا عند السماح بالتضمين من المصدر.</p>
+          <button class="gold-button" onclick="showPlayer()">مشاهدة الحلقة <span>▶</span></button>
+          <p class="notice">المشغّل تابع لمصدر خارجي. لا يستضيف هذا الموقع ملفات الفيديو.</p>
+        </div>
+      </div>
+      <div class="player-wrap" id="player" hidden>
+        <div class="player-head"><b>المدينة البعيدة – الحلقة 78</b><button onclick="hidePlayer()">إغلاق ✕</button></div>
+        <iframe title="مشغل الحلقة من AnaPlayer" src="https://w.anaplayer.online/albaplayer/uzak-sehir-s01e78/?serv=0" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <p class="notice">إذا لم يعمل المشغّل، فقد يمنع المصدر التضمين أو يكون الرابط غير متاح. استخدم المشاهدة من المصدر الأصلي.</p>
+      </div>
+    </section>
+
+    <section class="section" id="series">
+      <div class="section-heading"><div><p class="eyebrow">DISCOVER</p><h2>مسلسلات تركية</h2></div><span class="heading-line"></span></div>
+      <div class="series-grid">
+        <article class="series-card"><div class="poster poster-one"><span>01</span></div><h3>المدينة البعيدة</h3><p>دراما • عائلي</p></article>
+        <article class="series-card"><div class="poster poster-two"><span>02</span></div><h3>تحت الأرض</h3><p>دراما • تشويق</p></article>
+        <article class="series-card"><div class="poster poster-three"><span>03</span></div><h3>هذا البحر سوف يفيض</h3><p>دراما • اجتماعي</p></article>
+        <article class="series-card"><div class="poster poster-four"><span>04</span></div><h3>نصف الأم</h3><p>دراما • عائلي</p></article>
+      </div>
+    </section>
+
+    <section class="quote-band" id="news"><p class="eyebrow">BEYOND THE SCREEN</p><h2>كل حلقة... حكاية جديدة</h2><p>تابع آخر أخبار المسلسلات التركية ونجومها.</p></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">TD</span><span>TURC <b>DRAMA</b><small>عالم الدراما التركية</small></span></a><p>© <span id="year"></span> TURC DRAMA. جميع الحقوق محفوظة.</p><p class="footer-note">موقع معلوماتي مستقل. أسماء الأعمال والعلامات والصور تعود لأصحاب حقوقها. لا نستضيف ملفات الفيديو؛ وتُعرض المشغلات الخارجية فقط عند توفر الإذن والسماح بالتضمين.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
