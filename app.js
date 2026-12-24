@@ -1,3 +1,12 @@
 document.getElementById('year').textContent = new Date().getFullYear();
-function showPlayer(){document.getElementById('player').hidden=false;document.getElementById('player').scrollIntoView({behavior:'smooth',block:'center'});}
-function hidePlayer(){document.getElementById('player').hidden=true;}
+function showPlayer(){const p=document.getElementById('player');if(!p)return;p.hidden=false;p.scrollIntoView({behavior:'smooth',block:'center'});}
+function hidePlayer(){const p=document.getElementById('player');if(p)p.hidden=true;}
+const seriesData={
+ uzak:{number:'01',title:'المدينة البعيدة',meta:'دراما • عائلي • تشويق',description:'حكاية عائلية مليئة بالأسرار والصراعات والقرارات المصيرية، تتشابك فيها العلاقات بين أفراد العائلة وسط أحداث متصاعدة.',about:'تعرّف إلى عالم المدينة البعيدة، شخصياتها، تطورات قصتها وآخر أخبار حلقاتها. تُحدّث هذه الصفحة بالمعلومات والروابط الموثوقة عند توفرها.',tone:'one'},
+ yeraltı:{number:'02',title:'تحت الأرض',meta:'دراما • تشويق • جريمة',description:'عمل درامي مشحون بالتوتر والصراعات، حيث تتقاطع المصالح والأسرار وتواجه الشخصيات اختبارات صعبة.',about:'تابع دليل مسلسل تحت الأرض وأبرز مستجداته وتحليلات إعلاناته وحلقاته.',tone:'two'},
+ tasacak:{number:'03',title:'هذا البحر سوف يفيض',meta:'دراما • اجتماعي',description:'حكاية اجتماعية تتداخل فيها الروابط العائلية والمواجهات والمشاعر القوية في أجواء درامية.',about:'هذه الصفحة تجمع المعلومات الأساسية وآخر الأخبار المتعلقة بالمسلسل.',tone:'three'},
+ anne:{number:'04',title:'نصف الأم',meta:'دراما • عائلي',description:'قصة إنسانية تتمحور حول العائلة والعلاقات والاختيارات التي تغيّر حياة الشخصيات.',about:'تابع هنا أخبار المسلسل وتحديثات الحلقات والمعلومات المتاحة من المصادر الموثوقة.',tone:'four'}
+};
+const item=seriesData[new URLSearchParams(location.search).get('id')];
+if(item&&document.getElementById('detail-title')){document.title=item.title+' | TURC DRAMA';document.getElementById('detail-title').textContent=item.title;document.getElementById('detail-number').textContent=item.number;document.getElementById('detail-meta').textContent=item.meta;document.getElementById('detail-description').textContent=item.description;document.getElementById('detail-about').textContent=item.about;document.getElementById('detail-poster').classList.add('poster-'+item.tone);}
+else if(document.getElementById('detail-title')){document.getElementById('detail-title').textContent='المسلسل غير موجود';document.getElementById('detail-description').textContent='اختر أحد المسلسلات من الصفحة الرئيسية.';document.getElementById('detail-about').textContent='يمكنك العودة إلى قائمة المسلسلات لاختيار صفحة أخرى.';}
