@@ -81,7 +81,16 @@ async function loadSeries() {
       card.dataset.genre = series.genre || 'دراما';
 
       const poster = document.createElement('div');
-      poster.className = 'poster p1';
+poster.className = 'poster p1';
+
+const posterImage = document.createElement('img');
+posterImage.src = series.poster_url || 'https://xdhuzlqsefdcimlzraxg.supabase.co/storage/v1/object/public/series-posters/al-madina-al-baida.jpg.jpeg';
+posterImage.alt = series.title || '';
+posterImage.style.width = '100%';
+posterImage.style.height = '100%';
+posterImage.style.objectFit = 'cover';
+
+poster.appendChild(posterImage);
 if (serieshttps://xdhuzlqsefdcimlzraxg.supabase.co/storage/v1/object/public/series-posters/al-madina-al-baida.jpg.jpeg) {
  poster.className = 'poster p1';
 
