@@ -1,0 +1,6 @@
+const search=document.getElementById('search'),genre=document.getElementById('genre'),cards=[...document.querySelectorAll('.series-card')],empty=document.getElementById('empty');
+function filter(){let q=search.value.trim().toLowerCase(),g=genre.value,n=0;cards.forEach(c=>{let ok=c.dataset.title.toLowerCase().includes(q)&&(g==='all'||c.dataset.genre===g);c.style.display=ok?'':'none';if(ok)n++});empty.hidden=n!==0}
+search.addEventListener('input',filter);genre.addEventListener('change',filter);
+const modal=document.getElementById('modal'),title=document.getElementById('modal-title');document.querySelectorAll('.more').forEach(b=>b.addEventListener('click',()=>{title.textContent=b.dataset.series;modal.classList.add('show');modal.setAttribute('aria-hidden','false')}));
+function close(){modal.classList.remove('show');modal.setAttribute('aria-hidden','true')}document.getElementById('close').addEventListener('click',close);modal.addEventListener('click',e=>{if(e.target===modal)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+document.querySelector('.search-toggle').addEventListener('click',()=>{document.getElementById('series').scrollIntoView({behavior:'smooth'});search.focus()});
