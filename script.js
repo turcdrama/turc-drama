@@ -85,7 +85,11 @@ async function loadSeries() {
 if (serieshttps://xdhuzlqsefdcimlzraxg.supabase.co/storage/v1/object/public/series-posters/al-madina-al-baida.jpg.jpeg) {
  poster.className = 'poster p1';
 
-poster.style.backgroundImage = 'url("https://xdhuzlqsefdcimlzraxg.supabase.co/storage/v1/object/public/series-posters/al-madina-al-baida.jpg.jpeg")';
+poster.style.setProperty(
+  'background-image',
+  'url("https://xdhuzlqsefdcimlzraxg.supabase.co/storage/v1/object/public/series-posters/al-madina-al-baida.jpg.jpeg")',
+  'important'
+);
 poster.style.backgroundSize = 'cover';
 poster.style.backgroundPosition = 'center';
       const posterTitle = document.createElement('span');
