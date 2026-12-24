@@ -82,7 +82,11 @@ async function loadSeries() {
 
       const poster = document.createElement('div');
       poster.className = 'poster p1';
-
+if (series.poster_url) {
+  poster.style.backgroundImage = `url("${series.poster_url}")`;
+  poster.style.backgroundSize = 'cover';
+  poster.style.backgroundPosition = 'center';
+}
       const posterTitle = document.createElement('span');
       posterTitle.className = 'poster-title';
       posterTitle.textContent = series.title || '';
